@@ -1,0 +1,531 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `components` layer
+ *
+ * “Use the `components` layer for any more complicated classes you want to add
+ *  to your project that you'd still like to be able to override with utility
+ *  classes.”
+ *
+ *  — from https://tailwindcss.com/docs/adding-custom-styles#adding-component-classes
+ */
+
+/**
+ * Post title styles
+ *
+ * These will be applied to all headings with a `page-title` or `entry-title`
+ * class on the frontend and to the post title in the block editor.
+ *
+ * The supplied styles are meant to match the default `h1` classes from
+ * Tailwind Typography.
+ */
+.page-title,
+.entry-title {
+	@apply max-w-content mx-auto mb-6 text-3xl font-extrabold text-neutral-900;
+}
+
+/**
+ * Post meta and footer styles
+ *
+ * These will be applied to the post-specific elements to keep the post itself
+ * at content width pending custom styling.
+ */
+.entry-meta,
+.entry-footer,
+.post-navigation,
+#comments {
+	@apply max-w-content mx-auto mb-6;
+}
+
+/**
+ * Layout styles for centered content areas
+ *
+ * If you are controlling the width of your content area with styles applied
+ * to its container, you can delete the following styles whose selectors begin
+ * with `.page-content >` and `.entry-content >`. For more details, please see
+ * the following:
+ *
+ * https://make.wordpress.org/core/2021/06/29/on-layout-and-content-width-in-wordpress-5-8/
+ */
+.page-content>*,
+.entry-content>* {
+	/* Content width from the `theme.json` file */
+	@apply max-w-content mx-auto;
+}
+
+.entry-content>.alignwide {
+	/* Wide width from the `theme.json` file */
+	@apply max-w-wide;
+}
+
+.entry-content>.alignfull {
+	@apply max-w-none;
+}
+
+.entry-content>.alignleft {
+	@apply float-left mr-8;
+}
+
+.entry-content>.alignright {
+	@apply float-right ml-8;
+}
+
+/* =========================
+   Hero Section
+   ========================= */
+
+.hero-section {
+	position: relative;
+	min-height: 80vh;
+	/* controls hero height */
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+}
+
+/* Background image layer */
+.hero-section__bg {
+	position: absolute;
+	inset: 0;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	z-index: 0;
+}
+
+/* Content wrapper */
+.hero-section__inner {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	margin: 0 auto;
+	padding-top: 100px;
+	padding-bottom: 100px;
+}
+
+/* Text container */
+.hero-section__content {
+	max-width: 673px;
+	color: #ffffff;
+}
+
+/* Title */
+.hero-section__title {
+	font-size: clamp(32px, 4vw, 44px);
+	line-height: clamp(44px, 5vw, 56px);
+	font-weight: 700;
+}
+
+/* Subtitle */
+.hero-section__subtitle {
+	font-size: clamp(24px, 2.2vw, 36px);
+	line-height: clamp(32px, 2.6vw, 44px);
+	font-weight: 700;
+	color: #f1c500;
+}
+
+/* Description */
+.hero-section__description {
+	font-size: 14px;
+	line-height: 24px;
+	color: #fff;
+	letter-spacing: 0.5px;
+}
+
+/* CTA container */
+.hero-section__ctas {
+	display: flex;
+	gap: 1rem;
+	margin-bottom: 2rem;
+}
+
+/* Primary CTA */
+.hero-section__cta--primary {
+	background: #22b712;
+	color: #ffffff;
+	padding: 16px 24px;
+	border-radius: 12px;
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 24px;
+	text-decoration: none;
+}
+
+/* Secondary CTA */
+.hero-section__cta--secondary {
+	background: #ffffff;
+	color: #111827;
+	padding: 16px 24px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 24px;
+	text-decoration: none;
+}
+
+/* Review banner */
+.hero-section__review {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	background: #ffffff;
+	color: #111827;
+	padding: 14px 20px;
+	border-radius: 12px;
+	max-width: fit-content;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Review icon */
+.hero-section__review-icon {
+	font-size: 1.5rem;
+	color: #22c55e;
+}
+
+/* Review text */
+.hero-section__review-text {
+	font-size: 12px;
+	line-height: 22px;
+	font-weight: 400;
+	letter-spacing: 0.5px;
+	font-family: 'Jost', sans-serif;
+}
+
+.hero-section__review-desc p {
+	font-family: 'Jost', sans-serif;
+	color: #32484D;
+	font-size: 14px;
+	letter-spacing: 0.56px;
+}
+
+.hero-section__review-desc p a {
+	text-decoration: underline;
+	font-weight: 600;
+}
+
+.site-header__cta {
+	background-color: #22b712;
+	border-radius: 12px;
+	color: #fff;
+	letter-spacing: 0.5px;
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 24px;
+}
+
+.header-banner__text {
+	font-family: 'Jost', sans-serif;
+	font-size: 12px;
+	line-height: 22px;
+	letter-spacing: 0.5px;
+	font-weight: 400;
+}
+
+.header-banner__cta {
+	font-weight: 700;
+	font-size: 14px;
+	letter-spacing: 0.5px;
+}
+
+.header-banner__location-text {
+	font-size: 14px;
+	letter-spacing: 0.5px;
+}
+
+.header-banner__phone-text {
+	font-size: 14px;
+	font-weight: bold;
+}
+
+/* =========================================================
+   MODAL BASE
+========================================================= */
+
+.ms-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.ms-modal.hidden {
+	display: none;
+}
+
+.ms-modal__overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.6);
+}
+
+.ms-modal__content {
+	position: relative;
+	z-index: 1;
+	background: #fff;
+	width: 100%;
+	max-width: 720px;
+	margin: 0 16px;
+	border-radius: 24px;
+	padding: 120px 120px 120px 60px;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================================
+   FLUENT FORMS RESET 
+========================================================= */
+
+.fluentform fieldset {
+	border: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.fluentform .ff_submit_btn_wrapper {
+	display: none !important;
+	/* quitamos submit nativo */
+}
+
+/* =========================================================
+   MULTISTEP CORE
+========================================================= */
+
+.ms-step-active {
+	display: block;
+}
+
+.ms-step-1[style],
+.ms-step-2[style],
+.ms-step-3[style] {
+	display: block;
+}
+
+.ms-step-1:first-of-type {
+	padding-top: 32px !important;
+	margin-bottom: 4px !important;
+}
+
+.ms-step-2 {
+	padding-top: 32px;
+}
+
+.ms-step-3 {
+	padding-top: 32px !important;
+}
+
+.ms-step-2+* {
+	padding-top: 0;
+}
+
+.ms-step-3+* {
+	padding-top: 0 !important;
+}
+
+.ms-step-1:nth-of-type(2) p {
+	font-family: 'Jost', sans-serif;
+	font-size: 12px;
+	line-height: 22px;
+	letter-spacing: 0.5px;
+	font-weight: 400;
+	margin-bottom: 24px !important;
+}
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.fluentform .ff-el-group {
+	margin-bottom: 24px;
+}
+
+#fluentform_1 label[for="ff_1_email"],
+#fluentform_1 label[for="ff_1_names_first_name_"],
+#fluentform_1 label[for="ff_1_input_text"] {
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 24px;
+	letter-spacing: 0.5px;
+	color: #32484D;
+}
+
+#fluentform_1 label[for="ff_1_email"]::after,
+#fluentform_1 label[for="ff_1_names_first_name_"]::after,
+#fluentform_1 label[for="ff_1_input_text"]::after {
+	color: #32484D;
+	margin-left: -3px;
+}
+
+.fluentform input[type="text"],
+.fluentform input[type="email"],
+.fluentform input[type="text"] {
+	width: 100%;
+	height: 52px;
+	padding: 0 16px;
+	border-radius: 6px;
+	background: #f2f2f2;
+	font-size: 12px;
+	line-height: 22px;
+	letter-spacing: 0.5px;
+	font-family: 'Jost', sans-serif;
+	border: none;
+}
+
+.fluentform textarea {
+	min-height: 90px;
+	padding-top: 12px;
+	resize: none;
+}
+
+.fluentform input[type="text"]:focus,
+.fluentform input[type="email"]:focus,
+.fluentform textarea:focus {
+	background: #f2f2f2;
+}
+
+/* Error states */
+.fluentform .ff-el-is-error input,
+.fluentform .ff-el-is-error textarea {
+	border-color: #ef4444;
+	background: #fff;
+}
+
+.fluentform .ff-el-is-error .error {
+	color: #ef4444;
+	font-size: 14px;
+	margin-top: 6px;
+}
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.ms-actions {
+	display: flex;
+	gap: 12px;
+	margin-top: 32px;
+}
+
+.ms-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 56px;
+	padding: 16px 24px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	border: none;
+	transition: all 0.2s ease;
+}
+
+/* Next / Submit */
+.ms-btn--next,
+.ms-btn--submit {
+	background: #22B712;
+	color: #fff;
+	border: 2px solid transparent;
+}
+
+.ms-btn--next:hover,
+.ms-btn--submit:hover {
+	background: #22B712;
+	border: 2px solid black;
+}
+
+/* Back */
+.ms-btn--back {
+	background: #fff;
+	color: #111;
+	padding-inline: 0;
+	margin-right: 16px;
+}
+
+.ms-btn--back:hover {
+	background: #fff;
+}
+
+#fluentform_1_success,
+.ff-message-success {
+	display: none !important;
+}
+
+
+/* =========================================================
+   PROGRESS DOTS (si los usas)
+========================================================= */
+
+.ms-progress {
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	margin-top: 40px;
+}
+
+/* línea base */
+.ms-progress::before {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 0;
+	width: 100%;
+	height: 2px;
+	background-color: #e5e5e5;
+	transform: translateY(-50%);
+	z-index: 0;
+}
+
+/* línea activa (animada) */
+.ms-progress::after {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 0;
+	height: 2px;
+	background-color: #f4c400;
+	transform: translateY(-50%);
+	width: 0%;
+	transition: width 0.35s ease;
+	z-index: 0;
+}
+
+.ms-progress::after {
+	width: var(--active-line-width, 0%);
+}
+
+
+.ms-progress span {
+	position: relative;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background-color: #e5e5e5;
+	z-index: 1;
+	transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.ms-progress span.is-active {
+	background-color: #f4c400;
+	transform: scale(1.15);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 640px) {
+	.ms-modal__content {
+		padding: 32px 20px;
+		border-radius: 20px;
+	}
+
+	.ms-actions {
+		flex-direction: column;
+	}
+
+	.ms-btn {
+		width: 100%;
+	}
+}
