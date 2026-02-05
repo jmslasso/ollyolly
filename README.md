@@ -1,63 +1,140 @@
-ollyolly
-========
+# OllyOlly Theme
 
-Custom theme using ACF + Tailwind CSS
+Custom WordPress theme built using UnderscoreTW, Advanced Custom Fields (ACF), Tailwind CSS, and Fluent Forms.  
+This theme was developed with a strong focus on clean architecture, reusable components, and precise implementation based on Figma designs.
 
-## Quickstart
+---
 
-### Installation
+## Overview
 
-1. Move this folder to `wp-content/themes` in your local development environment
-2. Run `npm install && npm run dev` in this folder
-3. Activate this theme in your local WordPress installation
+This theme is designed as a modern, flexible foundation for WordPress projects that require:
 
-Using WordPress Multisite? Don’t forget that your theme must first be enabled via the Network Admin in order to be available for activation on a network site.
+- Component-based templating
+- Flexible content management using ACF
+- Utility-first styling with Tailwind CSS
+- Custom multi-step form experiences using Fluent Forms
+- High visual fidelity with Figma designs
+- Scalable structure for future growth
 
-### Development
+The goal of this project is to balance developer ergonomics with editorial flexibility, while maintaining performance and design accuracy.
 
-4. Run `npm run watch`
-5. Add [Tailwind utility classes](https://tailwindcss.com/docs/utility-first) with abandon
+---
 
-### Deployment
+## Key Features
 
-6. Run `npm run bundle`
-7. Upload the resulting zip file to your site using the “Upload Theme” button on the “Add Themes” administration page
+- Custom WordPress theme scaffolded with UnderscoreTW  
+- Tailwind CSS for consistent, utility-first styling  
+- ACF Flexible Content for modular page building  
+- Custom PHP templates and partials  
+- Fluent Forms integration with custom multi-step logic  
+- Modal-based form flows with validation and progress indicators  
+- Custom success states decoupled from Fluent default UI  
+- Accurate spacing, typography, and layout matching Figma designs  
+- Clean separation between layout, logic, and content  
 
-Or [deploy with the tool of your choice](https://underscoretw.com/docs/deployment/#h-other-deployment-options)!
+---
 
-## Full Documentation
+## Content Management
 
-### Fundamentals
+Content is managed primarily through Advanced Custom Fields:
 
-* [Installation](https://underscoretw.com/docs/installation/)  
-  Generate your custom theme, install it in WordPress and run your first Tailwind builds
-* [Development](https://underscoretw.com/docs/development/)  
-  Watch for changes, build for production and learn more about how _tw, WordPress and Tailwind work together
-* [Deployment](https://underscoretw.com/docs/deployment/)  
-  Share your new WordPress theme with the world
-* [Troubleshooting](https://underscoretw.com/docs/troubleshooting/)  
-  Find solutions to potential issues and answers to frequently asked questions
+- Flexible Content layouts allow editors to build pages without touching code  
+- Each section maps directly to a visual component  
+- Field groups are structured to mirror design intent  
+- Content remains portable and easy to refactor  
 
-### In Depth
+This approach keeps templates clean and avoids hard-coded content.
 
-* [Using Tailwind Typography](https://underscoretw.com/docs/tailwind-typography/)  
-  Customize front-end and back-end typographic styles
-* [JavaScript Bundling with esbuild](https://underscoretw.com/docs/esbuild/)  
-  Install and bundle JavaScript libraries (very quickly)
-* [Adding custom fonts](https://underscoretw.com/docs/custom-fonts/)
-  Host your fonts yourself or use a third party—and then add those fonts to your WordPress theme
-* [Linting and Code Formatting](https://underscoretw.com/docs/linting-code-formatting/)  
-  Catch bugs and stop thinking about formatting
-* [Keeping your theme up-to-date](https://underscoretw.com/docs/updating/)
-  How to update (and whether or not you should)
+---
 
-### Extras
+## Forms & User Interaction
 
-* [On Tailwind and WordPress](https://underscoretw.com/docs/wordpress-tailwind/)  
-  Understand how WordPress and Tailwind work together
-* [Styling HTML from outside the theme](https://underscoretw.com/docs/styling-html-from-outside-the-theme/)
-  Work with WordPress core, plugins and JavaScript libraries
-* [Managing Styles for Custom Blocks](https://underscoretw.com/docs/custom-blocks/)  
-  Learn strategies for using Tailwind in theme-specific custom blocks
-* [Setting Up Browsersync](https://underscoretw.com/docs/browsersync/)  
-  Add live reloads and synchronized cross-device testing to your workflow
+Forms are implemented using Fluent Forms, extended with custom logic to support:
+
+- Multi-step navigation
+- Client-side validation per step
+- Custom progress indicators
+- Modal open/close behavior
+- Custom success messaging outside Fluent’s default output
+
+The form experience is fully controlled at the theme level to allow design-driven UX decisions.
+
+---
+
+## Design Implementation
+
+All layouts and components were implemented following Figma designs closely, including:
+
+- Typography scale
+- Spacing and rhythm
+- Button styles and states
+- Modal behavior
+- Progress indicators and transitions
+
+The goal was to achieve pixel-accurate results while keeping the system flexible for future iterations.
+
+---
+
+## Development Workflow
+
+The theme is intended to be developed locally and compiled for production:
+
+- Development mode for active styling and layout work  
+- Watch mode for continuous updates during development  
+- Build mode for optimized production assets  
+
+Exact commands are defined in the project configuration and are not required to understand or maintain the theme structure.
+
+---
+
+## Deployment
+
+For deployment:
+
+- Build the theme assets
+- Package the theme directory
+- Upload or deploy using your preferred WordPress workflow
+
+The theme does not depend on environment-specific configuration and is safe to deploy across environments.
+
+---
+
+## Project Goals
+
+- Maintainable and readable codebase  
+- Clear separation of concerns  
+- Editor-friendly content structure  
+- Design-accurate front-end output  
+- Scalable foundation for future features  
+
+---
+
+## Notes
+
+This theme is intended as a custom solution, not a general-purpose distribution theme.  
+It is optimized for projects where design quality, flexibility, and structured content are priorities.
+
+---
+
+## License
+
+This project is private and intended for internal or client use only.
+
+## Local Installation & Live Access
+
+For review and testing purposes, a ZIP package will be provided via email that includes:
+
+- The complete WordPress theme
+- All required Advanced Custom Fields (ACF) field groups
+- Pre-configured ACF option pages
+- Existing page layouts and content
+
+This ZIP can be installed directly in a local WordPress environment without additional configuration.
+
+In addition to the local package, a live environment will be provided with:
+
+- A public URL to preview the site
+- WordPress admin access
+- Login credentials (username and password)
+
+This allows reviewers to explore both the front-end implementation and the back-end content structure without needing to set up the project manually.
